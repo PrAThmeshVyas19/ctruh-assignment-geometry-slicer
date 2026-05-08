@@ -3,7 +3,7 @@ import { ScenePart }  from './scene/ScenePart';
 import { CutManager } from './scene/CutManager';
 import { HUD }        from './ui/HUD';
 import { makeCube, makeSphere, makeCylinder, makeTorus } from './geometry/Primitives';
-import { mat4, vec3 } from 'gl-matrix';
+
 /**
  * Entry point for the Geometry Slicer application.
  * Orchestrates the relationship between the Renderer, Scene Logic (CutManager), and UI (HUD).
@@ -88,7 +88,7 @@ hud.updateOutliner(cutMgr.getParts(), null);
 
 
 
-function animate(time: number) {
+function animate() {
   renderer.render(cutMgr.getParts());
 
   
